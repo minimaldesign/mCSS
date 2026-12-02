@@ -16,24 +16,24 @@
     "prepare": "git config core.hooksPath .githooks"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.2.1",
-    "@astrojs/mdx": "^7.0.3",
-    "@astrojs/preact": "^6.0.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.1.1",
-    "astro-expressive-code": "^0.44.0",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/preact": "^6.1.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "astro-expressive-code": "^0.44.4",
     "astro-tunnel": "^0.1.9",
-    "postcss-mixins": "^11.0.3",
+    "postcss-mixins": "^12.1.2",
     "postcss-preset-env": "^10.1.5",
     "preact": "^10.26.5",
     "shiki": "^4.0.2",
     "web-features": "^3.23.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "@mdn/browser-compat-data": "^7.3.9",
-    "astro-purgecss": "^7.0.1",
+    "astro-purgecss": "^7.0.2",
     "esbuild": "^0.28.1",
     "postcss": "^8.5.19",
     "postcss-import": "^16.1.1",
@@ -45,5 +45,9 @@
     "astro-purgecss": {
       "purgecss": "$purgecss"
     }
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true,
+    "fsevents@2.3.3": true
   }
 }
